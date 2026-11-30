@@ -5,8 +5,8 @@ layout: post
 heading: Caring for Ageing Parents While Working: Finding Your Footing
 date: 2026-11-30
 read: 6 min read
-image: c9d0c5cd83
-image_alt: A cup of steaming tea on a wooden table beside a window, in soft morning light
+image: 84fe6af5b0
+image_alt: A smiling woman in a red top hugging her elderly mother from behind, both laughing and wearing glasses, outdoors among green trees
 draft: true
 ---
 
