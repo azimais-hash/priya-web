@@ -7,7 +7,6 @@ date: 2026-11-30
 read: 6 min read
 image: 385929ece8
 image_alt: An elderly woman in a cream cardigan and pearls sitting in a garden, holding hands with her adult daughter, who leans in with an arm around her shoulders
-draft: true
 ---
 
 Your phone buzzes in the middle of a meeting and your stomach drops before you have even looked at it. It might be your mum's neighbour, or the GP surgery, or your dad asking again where he put his glasses. You answer the message under the table, rejoin the conversation, and carry on as though nothing has happened. Later you drive across town with a bag of shopping, sort out the tablets for the week, and get home to children or a partner who also need you. If this is your life at the moment, I want you to know that what you are feeling makes complete sense.
