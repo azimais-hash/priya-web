@@ -5,8 +5,8 @@ layout: post
 heading: Caring for Ageing Parents While Working: Finding Your Footing
 date: 2026-11-30
 read: 6 min read
-image: 84fe6af5b0
-image_alt: A smiling woman in a red top hugging her elderly mother from behind, both laughing and wearing glasses, outdoors among green trees
+image: 385929ece8
+image_alt: An elderly woman in a cream cardigan and pearls sitting in a garden, holding hands with her adult daughter, who leans in with an arm around her shoulders
 draft: true
 ---
 
