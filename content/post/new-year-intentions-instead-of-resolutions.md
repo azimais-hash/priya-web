@@ -7,7 +7,6 @@ date: 2026-12-08
 read: 6 min read
 image: 679e86cb88
 image_alt: A woman writing in a spiral notebook with a red pen, sitting beside a lake in soft evening sunlight
-draft: true
 ---
 
 There is a particular feeling that arrives in the quiet days between Christmas and New Year. The house is still full, or suddenly very empty. The calendar for January is already filling up. Somewhere in the background is a familiar voice asking what you are going to change this year, and why you did not manage it last year. If you are tired of that voice, I understand. You are allowed to begin the year more gently.
