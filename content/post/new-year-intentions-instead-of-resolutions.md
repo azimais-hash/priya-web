@@ -10,7 +10,7 @@ image_alt: A woman writing in a spiral notebook with a red pen, sitting beside a
 draft: true
 ---
 
-There is a particular feeling that arrives in the quiet days between Christmas and New Year. The house is still full, or suddenly very empty. The calendar for January is already filling up. And somewhere in the background is a familiar voice asking what you are going to change this year, and why you did not manage it last year. If you are tired of that voice, I understand. You are allowed to begin the year more gently.
+There is a particular feeling that arrives in the quiet days between Christmas and New Year. The house is still full, or suddenly very empty. The calendar for January is already filling up. Somewhere in the background is a familiar voice asking what you are going to change this year, and why you did not manage it last year. If you are tired of that voice, I understand. You are allowed to begin the year more gently.
 
 ## The short answer
 
@@ -41,7 +41,7 @@ Find a quiet half hour if you can. A cup of tea, a notebook, a corner of the hou
 
 Notice what comes up as you read them. Sometimes the answer arrives straight away. Sometimes it takes a few days to surface, perhaps while you are washing up or walking somewhere. Both are fine.
 
-If this year has been a hard one, with loss, illness, a separation or simply more than you could comfortably carry, this reflection can bring up feelings that are tender. Go gently with yourself. I wrote about some of this in [When Christmas Feels Hard This Year](/post/christmas-feels-hard), and it may be a kinder place to start.
+If this year has been a hard one, with loss, illness, a separation or simply more than you could comfortably carry, this reflection can bring up feelings that are tender. Go gently with yourself, and take only the questions that feel right for now.
 
 ## How to set an intention that fits your real life
 
@@ -65,7 +65,7 @@ An intention becomes real when it shows up in something you actually do. If your
 
 ### Expect to drift, and come back
 
-You will forget your intention at times. Life will get loud. That is all part of it. The practice is simply noticing that you have drifted and turning back towards it, without a lecture. It can help to write the word or sentence somewhere they will see it, such as inside a diary or on a note by the kettle.
+You will forget your intention at times. Life will get loud. That is all part of it. The practice is simply noticing that you have drifted and turning back towards it, without a lecture. It can help to write the word or sentence somewhere you will see it, such as inside a diary or on a note by the kettle.
 
 ## A Mindful Moment for the turn of the year
 
