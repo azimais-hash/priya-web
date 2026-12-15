@@ -7,7 +7,6 @@ date: 2026-12-15
 read: 6 min read
 image: 04fee4f433
 image_alt: An open spiral notebook with a wooden pen resting on it, beside a cup of tea on a saucer on a wooden table in soft window light
-draft: true
 ---
 
 Perhaps it started as a passing thought on a Sunday evening. Perhaps it has been sitting quietly at the back of your mind for a couple of years. You have worked hard, you are good at what you do, and yet something in you keeps asking whether this is really how you want to spend the next chapter. If you are wondering about a career change at 50, and feeling unsure where to even begin, I wrote this for you.
