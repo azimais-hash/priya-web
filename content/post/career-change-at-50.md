@@ -22,9 +22,9 @@ So the place to begin is with yourself, gently and honestly. Job adverts, applic
 
 ## Why this question so often arrives around 50
 
-There is something about this stage of life that brings work into sharper focus. Children may be older or have left home. Parents may need more of you. Your body may be changing in ways that ask you to slow down and listen. And you may be looking at the years ahead and realising, perhaps for the first time, that they are not endless.
+There is something about this stage of life that brings work into sharper focus. Children may be older or have left home. Parents may need more of you. Your body may be changing in ways that ask you to slow down and listen, and you may be looking at the years ahead and realising, perhaps for the first time, that they are not endless.
 
-For many women, the career they have now was chosen at twenty two, often for very sensible reasons. It paid the bills, it was respectable, it fitted around family, or it was simply what was expected. That younger woman made good decisions with what she knew. But you have lived a great deal since then, and it is quite natural for the woman you are today to want something that suits her.
+For many women, the career they have now was chosen at twenty two, often for very sensible reasons. It paid the bills, it was respectable, it fitted around family, or it was simply what was expected. That younger woman made good decisions with what she knew, but you have lived a great deal since then, and it is quite natural for the woman you are today to want something that suits her.
 
 If you are a British South Asian woman, there may be an extra layer here. The career you chose may have carried your family's hopes as well as your own, and the idea of stepping away from it can feel like letting people down. That is worth acknowledging kindly. I write more about this on my page for [British South Asian women in midlife](/south-asian-midlife).
 
@@ -83,7 +83,7 @@ You do not need to answer this today. Just notice what comes up for you as you r
 
 If you knew you would be supported whatever you chose, what would you want your working life to feel like five years from now?
 
-And a small Mindful Moment for this week. The next time that Sunday evening feeling arrives, pause before you push it away. Put both feet on the floor, take three slow breaths, and simply ask yourself, "What is this feeling trying to tell me?" You do not have to act on the answer. Listening is enough for now.
+Here is a small Mindful Moment for this week. The next time that Sunday evening feeling arrives, pause before you push it away. Put both feet on the floor, take three slow breaths, and simply ask yourself, "What is this feeling trying to tell me?" You do not have to act on the answer. Listening is enough for now.
 
 ## When you are ready
 
